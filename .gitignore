@@ -4,9 +4,6 @@
 /public/hot
 /public/storage
 /storage/*.key
-/storage/framework/cache
-/storage/framework/sessions
-/storage/framework/views
 /vendor
 .env
 .env.backup
@@ -20,3 +17,23 @@ yarn-error.log
 /.fleet
 /.idea
 /.vscode
+
+# Ignore compiled views content but keep the directory
+/storage/framework/views/*
+!/storage/framework/views/.gitkeep
+
+# Ignore cache data content but keep the directory
+/storage/framework/cache/data/*
+!/storage/framework/cache/data/.gitkeep
+
+# Ignore sessions content but keep the directory
+/storage/framework/sessions/*
+!/storage/framework/sessions/.gitkeep
+
+# Ignore logs content but keep the directory
+/storage/logs/*
+!/storage/logs/.gitkeep
+
+# Keep bootstrap/cache directory
+/bootstrap/cache/*
+!/bootstrap/cache/.gitkeep
